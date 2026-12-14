@@ -40,7 +40,7 @@ def labels() -> None:
     filename = constants.DIRECTORY_DOWNLOADS / "testbed_labels.pdf"
     label_renderer.create_report(
         filename=filename,
-        layout=label_renderer.RendererLabelBolzoneDuo(),
+        layout_label=label_renderer.LayoutLabelBolzone(),
         labels=TENTACLES_INVENTORY.labels_data,
     )
     print(f"Created: {filename}")
