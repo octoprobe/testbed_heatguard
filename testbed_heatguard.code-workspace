@@ -4,18 +4,10 @@
             "name": "testbed_heatguard",
             "path": "."
         },
-        {
-            "name": "octoprobe",
-            "path": "../octoprobe"
-        },
-        {
-            "name": "testbed_showcase",
-            "path": "../testbed_showcase"
-        },
-        {
-            "name": "testbed_micropython",
-            "path": "../testbed_micropython"
-        }
+        // {
+        //     "name": "octoprobe",
+        //     "path": "../octoprobe"
+        // },
     ],
     "settings": {
         "[python]": {
@@ -57,19 +49,13 @@
         "files.watcherExclude": {
             "**/.git/objects/**": true,
             "**/.git/subtree-cache/**": true,
-            "**/node_modules/*/**": true
         }
     },
     "extensions": {
         "recommendations": [
             "charliermarsh.ruff",
-            "hediet.vscode-drawio",
             "iliazeus.vscode-ansi",
-            "lextudio.restructuredtext",
             "ms-python.python",
-            "njpwerner.autodocstring",
-            "swyddfa.esbonio",
-            "trond-snekvik.simple-rst",
         ]
     }
 }

@@ -220,7 +220,7 @@ class TentacleHeatguard(TentacleBase):  # pylint: disable=too-many-public-method
 
         if on:
             # Power on DUT
-            self.infra.power_dut_off_and_wait()
+            self.power_dut_off_and_wait()
 
             # Drain the diag buffer
             self.diag.drain()
@@ -229,7 +229,7 @@ class TentacleHeatguard(TentacleBase):  # pylint: disable=too-many-public-method
             logger.info(f"{self.dut.label}: Powered up: {tty}")
 
         else:
-            self.infra.power_dut_off_and_wait()
+            self.power_dut_off_and_wait()
 
     @func_logger
     def load_mp_infra(self) -> None:

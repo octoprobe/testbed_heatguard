@@ -7,6 +7,7 @@ from testbed_heatguard.constants import EnumFut, EnumTentacleType
 from .tentacle_spec import TentacleSpecHeatguard
 
 MCU_HEADGUARD = TentacleSpecHeatguard(
+    solder_version_latest="v1.0",
     tentacle_type=EnumTentacleType.TENTACLE_MCU,
     tentacle_tag="MCU_HEADGUARD",
     futs=[],
