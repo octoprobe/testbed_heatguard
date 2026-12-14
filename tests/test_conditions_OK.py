@@ -2,7 +2,7 @@ import logging
 
 from testbed_heatguard.tentacle_spec import TentacleHeatguard
 
-logger = logging.getLogger(__file__)
+logger = logging.getLogger(__name__)
 
 
 def test_ok(dut_power_up: TentacleHeatguard) -> None:

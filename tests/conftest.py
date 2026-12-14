@@ -20,7 +20,7 @@ from testbed_heatguard.constants import (
 from testbed_heatguard.tentacle_spec import TentacleHeatguard
 from testbed_heatguard.util_testbed import Testbed
 
-logger = logging.getLogger(__file__)
+logger = logging.getLogger(__name__)
 
 TESTBED: Testbed | None = None
 DIRECTORY_OF_THIS_FILE = pathlib.Path(__file__).parent

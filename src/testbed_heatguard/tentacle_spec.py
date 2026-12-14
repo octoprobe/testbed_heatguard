@@ -23,7 +23,7 @@ from .constants import (
 )
 from .util_diag import Diag
 
-logger = logging.getLogger(__file__)
+logger = logging.getLogger(__name__)
 
 DIRECTORY_OF_THIS_FILE = pathlib.Path(__file__).parent
 FILENAME_DUT_FIRWARE_SPEC = DIRECTORY_OF_THIS_FILE / "util_tentacle_dut_firmware.json"

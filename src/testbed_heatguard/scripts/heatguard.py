@@ -19,7 +19,7 @@ from octoprobe.util_tentacle_label import label_renderer
 from .. import constants, tentacle_spec
 from ..tentacles_inventory import TENTACLES_INVENTORY
 
-logger = logging.getLogger(__file__)
+logger = logging.getLogger(__name__)
 
 # 'typer' does not work correctly with typing.Annotated
 # Required is: typing_extensions.Annotated

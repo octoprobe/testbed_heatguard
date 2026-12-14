@@ -4,7 +4,7 @@ import pytest
 
 from testbed_heatguard.tentacle_spec import Inject, TentacleHeatguard
 
-logger = logging.getLogger(__file__)
+logger = logging.getLogger(__name__)
 
 
 def test_Tguard_high(dut_power_up: TentacleHeatguard) -> None:

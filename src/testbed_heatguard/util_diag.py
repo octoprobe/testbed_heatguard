@@ -8,7 +8,7 @@ import serial
 from octoprobe.util_pytest.util_func_logger import func_logger
 from octoprobe.util_pytest.util_logging_handler_color import EnumColors
 
-logger = logging.getLogger(__file__)
+logger = logging.getLogger(__name__)
 
 
 class Diag:

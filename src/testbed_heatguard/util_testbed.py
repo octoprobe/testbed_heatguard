@@ -16,7 +16,7 @@ from .constants import DIRECTORY_TESTRESULTS_DEFAULT, EnumFut
 from .tentacle_spec import TentacleHeatguard
 from .util_diag import Diag
 
-logger = logging.getLogger(__file__)
+logger = logging.getLogger(__name__)
 
 DIRECTORY_OF_THIS_FILE = pathlib.Path(__file__).parent
 
