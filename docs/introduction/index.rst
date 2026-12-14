@@ -1,8 +1,8 @@
 Introduction
 ============
 
-.. image:: images/pcb_soldered_side.jpg
-   :width: 600px
+.. image:: images/pcb_soldered.jpg
+   :height: 500px
    :align: center
 
 .. toctree::
