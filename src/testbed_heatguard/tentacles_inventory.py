@@ -11,33 +11,50 @@ TENTACLES_INVENTORY = (
         testbed_instance="ch_hans_1",
         tentacles=[
             (
-                # HeatGuart v0.1
+                # HeatGuart v0.3
                 "de6528b3cb68-3836",
                 HwVersion.V06,
-                "v1.0",
+                "v1.0-micropython",
                 tentacle_specs.MCU_HEADGUARD,
+                True,
             ),
             (
-                # HeatGuart v0.2
+                # HeatGuart v0.3
                 "de6528b3cb64-6938",
                 HwVersion.V06,
                 "v1.0-zephyr",
                 tentacle_specs.MCU_HEADGUARD,
+                True,
             ),
             (
                 # HeatGuart v0.3
                 "de655035873b-7721",
                 HwVersion.V07,
-                "v1.0",
+                "v1.0-micropython",
                 tentacle_specs.MCU_HEADGUARD,
+                True,
             ),
             (
                 # Demo Teqable
                 # HeatGuart v0.1
                 "de6528b3cb4a-4b35",
                 HwVersion.V06,
-                "v1.0",
+                "v1.0-micropython",
                 tentacle_specs.MCU_HEADGUARD,
+                True,
+            ),
+        ],
+    )
+    .add_testbed_instance(
+        testbed_instance="de_eder_1",
+        tentacles=[
+            (
+                # HeatGuart v0.3
+                "de6550358761-1a21",
+                HwVersion.V07,
+                "v1.0-micropython",
+                tentacle_specs.MCU_HEADGUARD,
+                True,
             ),
         ],
     )
@@ -48,8 +65,9 @@ TENTACLES_INVENTORY = (
                 # HeatGuart v0.3
                 "de6550358721-4621",
                 HwVersion.V07,
-                "v1.0",
+                "v1.0-micropython",
                 tentacle_specs.MCU_HEADGUARD,
+                True,
             ),
         ],
     )
