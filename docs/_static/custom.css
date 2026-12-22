@@ -15,3 +15,24 @@
 .wy-nav-content {
     padding: 1.618em 2em;
 }
+
+/* Centered images: gap to the following text and a shadow to set them apart */
+.rst-content img.align-center {
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+/* Images side by side: ".. container:: image-row" */
+.rst-content .image-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.rst-content .image-row img {
+    max-width: 100%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
