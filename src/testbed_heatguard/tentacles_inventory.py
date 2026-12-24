@@ -46,6 +46,27 @@ TENTACLES_INVENTORY = (
         ],
     )
     .add_testbed_instance(
+        testbed_instance="ch_chriesibaum_1",
+        tentacles=[
+            (
+                # HeatGuart v0.3
+                "de65c8308f3f-7536",
+                HwVersion.V09,
+                "v1.0-micropython",
+                tentacle_specs.MCU_HEADGUARD,
+                True,
+            ),
+            (
+                # HeatGuart v0.3
+                "de65c8308f14-7336",
+                HwVersion.V09,
+                "v1.0-zephyr",
+                tentacle_specs.MCU_HEADGUARD,
+                True,
+            ),
+        ],
+    )
+    .add_testbed_instance(
         testbed_instance="de_eder_1",
         tentacles=[
             (

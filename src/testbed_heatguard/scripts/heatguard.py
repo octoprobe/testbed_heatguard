@@ -66,7 +66,9 @@ def dut_copy_main() -> None:
             tentacle.copy_micropython_main(restart_dut=True)
 
 
-@app.command(help="Flash micropython to DUT.")
+@app.command(
+    help="Flash micropython/zephyr to DUT depending on what tentacle is connected."
+)
 def dut_flash(
     firmware_url: str = str(
         constants.DIRECTORY_REPO / "heatguard_zephyr" / "zephyr.uf2"
